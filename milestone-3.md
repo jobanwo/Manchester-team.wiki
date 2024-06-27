@@ -1,0 +1,1 @@
+Code runs quicker and has simpler functions
